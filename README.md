@@ -35,4 +35,4 @@ A desktop screen pet that helps you stop procrastinating. It flys across your sc
 
 **Copyright © 2026 Zia Rizandeen. All rights reserved.**
 
-This project does not have an open-source license. Feel free to look at the code, download it, and test it out for yourself. However, you do not have permission to modify the code, reuse the assets/skins, or re-upload/redistribute this project anywhere else without asking me first.
+This project does not have an open-source license. Feel free to look at the code, download it, and test it out for yourself. However, you do not have permission to modify the code or to re-upload/redistribute this project anywhere else without asking me first.

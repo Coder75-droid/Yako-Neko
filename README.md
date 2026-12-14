@@ -16,7 +16,7 @@ A desktop screen pet that helps you stop procrastinating. It flys across your sc
    ```bash
    cd Yako-Neko
    ```
-3. **Install the packages:** (This builds your node_modules folder)
+3. **Install the packages:**
    ```bash
    npm install
    ```
